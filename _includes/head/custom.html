@@ -152,6 +152,15 @@
   background: var(--cna-stone-wash); color: var(--cna-soft);
   line-height: 1.4;
 }
+/* Venue and funder names are proper nouns — NeurIPS, PoPETs, IEICE,
+   Pattern Recognition — and the chip's uppercase styling destroys them.
+   Uppercase is right for the category labels the chip was built for (Award,
+   Journal, Member); it is wrong for a name. Opt out explicitly by class so
+   the exception is visible in the markup rather than inferred from position. */
+.cna-chip-name{
+  text-transform: none;
+  letter-spacing: .01em;
+}
 .cna-chip-paper  { background: var(--cna-crimson-wash); color: var(--cna-crimson); }
 .cna-chip-talk   { background: var(--cna-indigo-wash);  color: var(--cna-indigo);  }
 .cna-chip-award  { background: var(--cna-forest-wash);  color: var(--cna-forest);  }
