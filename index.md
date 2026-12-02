@@ -34,6 +34,18 @@ We are Cryptology &amp; Algorithm Lab and our leader is Professor [Jae Hong Seo]
 
 <div id="annual-news-grid" class="cna-card-grid" markdown="0">
 
+  <article class="cna-card cna-cat-talk" data-cat="paper" data-date="2026-12-02">
+    <header class="cna-card-head">
+      <span class="cna-chip cna-chip-talk">Conference</span>
+      <time class="cna-card-meta">Dec 2, 2026</time>
+    </header>
+    <div class="cna-card-body">
+      <p>Accepted for publication at <b>PoPETs 2027</b> (Proceedings on Privacy Enhancing Technologies).</p>
+      <p><b>Seunghun Paik</b>, Nirajan Koirala, Jack Nero, <b>Hyunjung Son</b>, <b>Yunki Kim</b>, <b>Jae Hong Seo</b>, and Taeho Jung<br>
+      <i>Concretely Efficient High-Dimensional Fuzzy PSI for Cosine Similarity and Hamming Distance</i></p>
+    </div>
+  </article>
+
   <article class="cna-card cna-cat-seminar" data-cat="talk" data-date="2026-11-27">
     <header class="cna-card-head">
       <span class="cna-chip cna-chip-seminar">Talk</span>

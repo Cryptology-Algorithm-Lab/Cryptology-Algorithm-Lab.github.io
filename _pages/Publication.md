@@ -565,8 +565,20 @@ header:
 <h2 id="conference">Conference</h2>
 
 <details class="cna-year" open markdown="0">
-  <summary><h3>2027</h3><span class="cna-year-count">1 paper</span><svg class="cna-year-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></summary>
+  <summary><h3>2027</h3><span class="cna-year-count">2 papers</span><svg class="cna-year-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></summary>
   <div class="cna-year-body">
+
+  <article class="cna-row">
+    <span class="cna-row-meta">C34</span>
+    <div class="cna-row-main">
+      <div class="cna-row-title"><b>Seunghun Paik</b>, Nirajan Koirala, Jack Nero, <b>Hyunjung Son</b>, <b>Yunki Kim</b>, <b>Jae Hong Seo</b>, and Taeho Jung</div>
+      <div class="cna-row-sub"><i>Concretely Efficient High-Dimensional Fuzzy PSI for Cosine Similarity and Hamming Distance</i></div>
+    </div>
+    <div class="cna-row-aside">
+      <span class="cna-chip cna-chip-talk">PoPETs</span>
+      <span class="cna-row-aside-detail">2027 · TBA</span>
+    </div>
+  </article>
 
   <article class="cna-row">
     <span class="cna-row-meta">C33</span>
