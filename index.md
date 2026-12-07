@@ -34,6 +34,16 @@ We are Cryptology &amp; Algorithm Lab and our leader is Professor [Jae Hong Seo]
 
 <div id="annual-news-grid" class="cna-card-grid" markdown="0">
 
+  <article class="cna-card cna-cat-member" data-cat="people" data-date="2026-12-07">
+    <header class="cna-card-head">
+      <span class="cna-chip cna-chip-member">Member</span>
+      <time class="cna-card-meta">Dec 7, 2026</time>
+    </header>
+    <div class="cna-card-body">
+      Undergraduate student <b>Jihun Lee</b> joined our Cryptology &amp; Algorithm Lab. We are delighted to welcome him.
+    </div>
+  </article>
+
   <article class="cna-card cna-cat-talk" data-cat="paper" data-date="2026-12-02">
     <header class="cna-card-head">
       <span class="cna-chip cna-chip-talk">Conference</span>
