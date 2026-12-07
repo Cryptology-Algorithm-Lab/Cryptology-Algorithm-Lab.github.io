@@ -170,7 +170,7 @@ header:
 <section class="cna-roster cna-section" markdown="0">
   <header class="cna-section-head">
     <h2 id="undergrad">Undergraduate Student</h2>
-    <span class="cna-section-count">4</span>
+    <span class="cna-section-count">3</span>
   </header>
   <div class="cna-roster-grid">
 
@@ -197,20 +197,6 @@ header:
             <span class="cna-member-role">Undergraduate</span>
             <span class="cna-member-motto">Measure twice, cut once.</span>
             <span class="cna-member-interests">AI Security</span>
-          </div>
-        </div>
-      </summary>
-    </details>
-
-    <details class="cna-member">
-      <summary>
-        <div class="cna-member-card">
-          <img src="{{ site.url }}{{ site.baseurl }}/assets/images/minakim.jpeg" alt="Mina Kim" class="cna-member-photo">
-          <div class="cna-member-meta">
-            <span class="cna-member-name">Mina Kim</span>
-            <span class="cna-member-role">Undergraduate</span>
-            <span class="cna-member-motto">Less overthinking, more action.</span>
-            <span class="cna-member-interests">Cryptography</span>
           </div>
         </div>
       </summary>
@@ -299,7 +285,7 @@ header:
 <details class="cna-year" markdown="0">
   <summary>
     <h3 id="alumni-undergrad">Alumni — Undergraduate</h3>
-    <span class="cna-year-count">21</span>
+    <span class="cna-year-count">22</span>
     <svg class="cna-year-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
   </summary>
   <div class="cna-year-body">
@@ -325,6 +311,7 @@ header:
       <div class="cna-alum"><span class="cna-alum-name">Heejin Kim</span></div>
       <div class="cna-alum"><span class="cna-alum-name">Ingeun Yun</span></div>
       <div class="cna-alum"><span class="cna-alum-name">Insoo Kim</span></div>
+      <div class="cna-alum"><span class="cna-alum-name">Mina Kim</span></div>
     </div>
   </div>
 </details>
