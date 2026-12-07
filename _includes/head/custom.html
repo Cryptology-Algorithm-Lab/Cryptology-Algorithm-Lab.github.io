@@ -16,9 +16,6 @@
      Reference: ~/lab-homepage-ops/proposals/design-20260523-v2-design-system.md
 ============================================================ -->
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap" rel="stylesheet">
 
 <style type="text/css">
 
@@ -401,13 +398,20 @@
   padding: 3px 8px; background: var(--cna-stone-wash);
   border-radius: var(--cna-radius-pill);
 }
+/* Serif italic rather than a script face. The motto still has to read as a
+   quotation and not as more metadata, which an upright sans does not manage,
+   but a handwriting face costs too much legibility at this size. Georgia is
+   present on Windows, macOS and iOS; Android falls back to its default serif,
+   which is a shape difference rather than a readability one. Nothing else on
+   the site used Caveat, so this removes the Google Fonts request entirely. */
 .cna-member-motto{
-  font-family: 'Caveat', cursive;
-  font-size: 28px;
-  font-weight: 500;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 20px;
+  font-weight: 400;
   color: var(--cna-soft);
-  line-height: 1.2; margin-top: 8px;
-  letter-spacing: .01em;
+  line-height: 1.3; margin-top: 8px;
+  letter-spacing: 0;
 }
 .cna-member-interests{
   font-size: var(--cna-fs-sm); color: var(--cna-soft);
@@ -862,7 +866,7 @@ body{
    after being clicked open (grid-column: 1 / -1). Otherwise wraps.
    round-9 fix: EXCLUDE the Prof case (:only-child with bio → 2-col
    split layout puts the meta column at ~220px which is too narrow
-   for the 28px Caveat motto — it'd truncate with '...'). Let motto
+   for the motto — it'd truncate with '...'). Let motto
    wrap there so the full quote is always readable. */
 .cna-roster-grid > .cna-member:only-child:not(:has(.cna-member-bio)) .cna-member-motto,
 .cna-member[open]:not(:only-child) .cna-member-motto{
@@ -954,8 +958,8 @@ body{
   letter-spacing: .06em;
 }
 .cna-member-motto{
-  font-size: var(--cna-fs-2xl);
-  line-height: 1.1;
+  font-size: var(--cna-fs-md);
+  line-height: 1.35;
   margin-top: 10px;
 }
 .cna-member-interests{
@@ -1038,9 +1042,10 @@ body{
 }
 /* (round-8 reversion: keep the eyebrow on homepage too — user
    liked having the lab full name + Hanyang University there.) */
-/* (#3) Yesteryear motto — soften the amber to a desaturated warm gray so it stops shouting */
+/* (#3) Motto colour — warm brown rather than amber. Darkened from #8C6B3A,
+   which cleared AA on white by a hair at 4.91:1, to 6.24:1 at the same hue. */
 .cna-member-motto{
-  color: #8C6B3A;
+  color: #7A5B2E;
 }
 
 /* (#4) Member open-state — drop amber alarm border, use stone */
