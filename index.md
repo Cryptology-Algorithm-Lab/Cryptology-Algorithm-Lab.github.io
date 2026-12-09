@@ -521,7 +521,7 @@ We are Cryptology &amp; Algorithm Lab and our leader is Professor [Jae Hong Seo]
   <article class="cna-card cna-cat-seminar" data-series="fall-winter" data-date="2026-12-09">
     <header class="cna-card-head">
       <span class="cna-chip cna-chip-seminar">Dec 9 · 16:00–18:00</span>
-      <span class="cna-card-meta cna-tba">TBA</span>
+      <a class="cna-card-meta" href="https://drive.google.com/file/d/1HbF2OlDd6cwW_uaEthbiVwtTZOJwdYao/view?usp=sharing" target="_blank" rel="noopener">Slides ↗</a>
     </header>
     <div class="cna-card-body">
       <b>Fuzzy Private Information Retrieval via Improved Function Secret Sharing</b><br>
