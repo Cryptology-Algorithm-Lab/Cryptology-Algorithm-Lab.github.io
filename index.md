@@ -40,7 +40,7 @@ We are Cryptology &amp; Algorithm Lab and our leader is Professor [Jae Hong Seo]
       <time class="cna-card-meta">Dec 18, 2026</time>
     </header>
     <div class="cna-card-body">
-      Ph.D. <b>Hyeonbum Lee</b>, an alumnus of our lab, has been appointed as an Assistant Professor at Seoul Women's University (서울여자대학교 지능정보보호학부) in South Korea. Congratulations!
+      Ph.D. <b>Hyeonbum Lee</b>, an alumnus of our lab, has been appointed as an Assistant Professor in the Division of Intelligent Information Security at Seoul Women's University (서울여자대학교 지능정보보호학부) in South Korea. Congratulations!
     </div>
   </article>
 
