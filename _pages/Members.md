@@ -265,7 +265,7 @@ header:
     <div class="cna-alumni-grid">
       <div class="cna-alum">
         <span class="cna-alum-name">Hyeonbum Lee</span>
-        <span class="cna-alum-affil">— Postdoc, Seoul National University</span>
+        <span class="cna-alum-affil">— Faculty, Seoul Women’s University</span>
         <span class="cna-alum-when">Graduated Aug 2025</span>
       </div>
       <div class="cna-alum">
