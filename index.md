@@ -458,7 +458,7 @@ We are Cryptology &amp; Algorithm Lab and our leader is Professor [Jae Hong Seo]
   <details class="cna-year" data-series-block="fall-winter" data-series-label="2026 Fall / 2027 Winter" open markdown="0">
     <summary>
       <h3>2026 Fall · 2027 Winter Seminar</h3>
-      <span class="cna-year-count">8 sessions</span>
+      <span class="cna-year-count">10 sessions</span>
       <svg class="cna-year-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
     </summary>
     <div class="cna-year-body">
@@ -548,6 +548,28 @@ We are Cryptology &amp; Algorithm Lab and our leader is Professor [Jae Hong Seo]
     <div class="cna-card-body">
       <b>Fuzzy Private Information Retrieval via Improved Function Secret Sharing</b><br>
       <span style="color:var(--cna-soft)">Seunghun Paik · Natural Building 746</span>
+    </div>
+  </article>
+
+  <article class="cna-card cna-cat-seminar" data-series="fall-winter" data-date="2026-12-29">
+    <header class="cna-card-head">
+      <span class="cna-chip cna-chip-seminar">Dec 29 · 13:00</span>
+      <span class="cna-card-meta cna-tba">TBA</span>
+    </header>
+    <div class="cna-card-body">
+      <b>Orientation · Numerical Analysis</b><br>
+      <span style="color:var(--cna-soft)">Seunghun Paik · Place TBA</span>
+    </div>
+  </article>
+
+  <article class="cna-card cna-cat-seminar" data-series="fall-winter" data-date="2026-12-31">
+    <header class="cna-card-head">
+      <span class="cna-chip cna-chip-seminar">Dec 31 · 13:00</span>
+      <span class="cna-card-meta cna-tba">TBA</span>
+    </header>
+    <div class="cna-card-body">
+      <b>Generative Models: GAN, VAE, and DDPM</b><br>
+      <span style="color:var(--cna-soft)">Jihun Lee · Place TBA</span>
     </div>
   </article>
 
