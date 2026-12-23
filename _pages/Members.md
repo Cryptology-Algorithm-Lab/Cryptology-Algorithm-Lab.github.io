@@ -89,7 +89,7 @@ header:
         <div class="cna-member-card">
           <img src="{{ site.url }}{{ site.baseurl }}/assets/images/Chanwoo.jpg" alt="Chanwoo Hwang" class="cna-member-photo">
           <div class="cna-member-meta">
-            <span class="cna-member-name">Chanwoo Hwang</span>
+            <a class="cna-member-name" href="https://chan-woo-h.github.io/">Chanwoo Hwang<span class="cna-ext">↗</span></a>
             <span class="cna-member-role">Integrated Ms&amp;Ph.D</span>
             <span class="cna-member-motto">To doubt is safer than to be secure.</span>
             <span class="cna-member-interests">AI Security · Deep Learning Algorithm </span>
